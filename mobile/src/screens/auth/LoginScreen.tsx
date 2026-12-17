@@ -65,11 +65,11 @@ export const LoginScreen: React.FC = () => {
     try {
       const data = isRegister
         ? await authApi.registerEmail({
-            name: name.trim(),
-            email: email.trim(),
-            password,
-            activeRole: role,
-          })
+          name: name.trim(),
+          email: email.trim(),
+          password,
+          activeRole: role,
+        })
         : await authApi.loginEmail({ email: email.trim(), password });
       await setSession(data.user, data.accessToken, data.refreshToken);
     } catch (err: any) {
