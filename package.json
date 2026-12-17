@@ -1,0 +1,14 @@
+{
+  "name": "family-health-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:backend": "pnpm --filter backend dev",
+    "build:backend": "pnpm --filter backend build",
+    "start:backend": "pnpm --filter backend start",
+    "dev:mobile": "pnpm --filter mobile start",
+    "typecheck:backend": "pnpm --filter backend typecheck",
+    "typecheck:mobile": "pnpm --filter mobile typecheck",
+    "typecheck": "pnpm typecheck:backend && pnpm typecheck:mobile"
+  }
+}
