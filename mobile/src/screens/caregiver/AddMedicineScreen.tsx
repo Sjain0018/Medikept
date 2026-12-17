@@ -223,3 +223,4 @@ const styles = StyleSheet.create({
   pillActive: { backgroundColor: '#0F4C81', borderColor: '#0F4C81' },
   pillText: { fontSize: 13, fontWeight: '600', color: '#334155' },
 });
+

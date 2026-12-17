@@ -129,3 +129,4 @@ const styles = StyleSheet.create({
   qrBox: { alignItems: 'center', gap: 12, paddingTop: 10 },
   code: { fontSize: 24, fontWeight: '900', letterSpacing: 3, color: '#0F4C81' },
 });
+

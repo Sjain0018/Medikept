@@ -252,3 +252,4 @@ const styles = StyleSheet.create({
   statusBanner: { marginTop: 12, borderRadius: 10, padding: 12, alignItems: 'center' },
   secondaryRow: { flexDirection: 'row', gap: 10 },
 });
+

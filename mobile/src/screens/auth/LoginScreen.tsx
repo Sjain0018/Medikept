@@ -249,3 +249,4 @@ const styles = StyleSheet.create({
   },
   link: { color: '#0F4C81', textAlign: 'center', fontWeight: '600', marginTop: 6 },
 });
+
